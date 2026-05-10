@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="La Maison Doree - An award-winning fine dining experience with exquisite cuisine, elegant ambiance, and world-class service." />
+    <title>La Maison Doree | Fine Dining Restaurant</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-logo">La Maison Doree</div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor Glow -->
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <!-- Music Toggle -->
+    <button id="music-toggle" class="music-toggle" aria-label="Toggle background music">
+        <svg class="music-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l12-2v13" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="18" cy="16" r="3" />
+        </svg>
+        <svg class="music-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="1" y1="1" x2="23" y2="23" />
+            <path d="M9 18V5l12-2v13" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="18" cy="16" r="3" />
+        </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">La Maison <span>Doree</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#reservation" class="nav-cta">Book a Table</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#reservation" class="nav-cta-mobile">Book a Table</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle animate-reveal">Est. 1987 &mdash; Paris, France</p>
+            <h1 class="hero-title animate-reveal">La Maison <span>Doree</span></h1>
+            <p class="hero-tagline animate-reveal">Where culinary artistry meets timeless elegance</p>
+            <div class="hero-buttons animate-reveal">
+                <a href="#reservation" class="btn btn-primary">Book a Table</a>
+                <a href="#menu" class="btn btn-outline">View Menu</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <p class="section-subtitle">Our Story</p>
+                <h2 class="section-title">A Legacy of <span>Excellence</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-images scroll-animate">
+                    <div class="about-img-main">
+                        <img src="https://images.pexels.com/photos/2608024/pexels-photo-2608024.jpeg?auto=compress&cs=tinysrgb&w=600"
+                            alt="Restaurant interior" loading="lazy" />
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="https://images.pexels.com/photos/3184192/pexels-photo-3184192.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Chef preparing dish" loading="lazy" />
+                    </div>
+                    <div class="about-badge">
+                        <span class="about-badge-number">37</span>
+                        <span class="about-badge-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content scroll-animate">
+                    <h3>Where Tradition Meets Innovation</h3>
+                    <p>Founded in the heart of Paris in 1987, La Maison Doree has been a beacon of culinary excellence
+                        for over three decades. Our philosophy is simple: source the finest ingredients, prepare them
+                        with passion, and serve them with grace.</p>
+                    <p>Every dish that leaves our kitchen tells a story &mdash; of heritage, of seasons, of the
+                        relentless pursuit of perfection. We believe dining is not merely about sustenance; it is an art
+                        form, a celebration of life's finest moments.</p>
+                    <div class="about-chef">
+                        <img src="https://images.pexels.com/photos/887828/pexels-photo-887828.jpeg?auto=compress&cs=tinysrgb&w=100"
+                            alt="Chef Laurent" loading="lazy" />
+                        <div>
+                            <h4>Chef Laurent Dupont</h4>
+                            <p>Executive Chef &amp; Co-Founder</p>
+                        </div>
+                    </div>
+                    <div class="about-counters">
+                        <div class="counter-item">
+                            <span class="counter-number" data-target="37">0</span>
+                            <span class="counter-label">Years Experience</span>
+                        </div>
+                        <div class="counter-item">
+                            <span class="counter-number" data-target="50000">0</span>
+                            <span class="counter-label">Happy Guests</span>
+                        </div>
+                        <div class="counter-item">
+                            <span class="counter-number" data-target="120">0</span>
+                            <span class="counter-label">Signature Dishes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <p class="section-subtitle">Our Menu</p>
+                <h2 class="section-title">Culinary <span>Masterpieces</span></h2>
+            </div>
+            <div class="menu-filters scroll-animate">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starters">Starters</button>
+                <button class="filter-btn" data-filter="mains">Main Course</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+            <div class="menu-grid" id="menu-grid">
+
+                <!-- Starters -->
+                <div class="menu-card scroll-animate" data-category="starters">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Truffle Soup" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Black Truffle Velouté</h3>
+                            <span class="menu-card-price">$38</span>
+                        </div>
+                        <p>Silky truffle soup with crème fraîche and chive oil</p>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-animate" data-category="starters">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/2098085/pexels-photo-2098085.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Tuna Tartare" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Tuna Tartare</h3>
+                            <span class="menu-card-price">$42</span>
+                        </div>
+                        <p>Yellowfin tuna with avocado, sesame, and yuzu</p>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-animate" data-category="starters">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Foie Gras" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Seared Foie Gras</h3>
+                            <span class="menu-card-price">$52</span>
+                        </div>
+                        <p>Caramelized foie gras with fig compote and brioche</p>
+                    </div>
+                </div>
+
+                <!-- Main Course -->
+                <div class="menu-card scroll-animate" data-category="mains">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/675951/pexels-photo-675951.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Wagyu Steak" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>A5 Wagyu Ribeye</h3>
+                            <span class="menu-card-price">$128</span>
+                        </div>
+                        <p>Premium Japanese wagyu with truffle jus and seasonal vegetables</p>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-animate" data-category="mains">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/725998/pexels-photo-725998.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Lobster Thermidor" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Lobster Thermidor</h3>
+                            <span class="menu-card-price">$96</span>
+                        </div>
+                        <p>Whole Maine lobster with cognac cream and gruyère gratin</p>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-animate" data-category="mains">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Rack of Lamb" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Herb-Crusted Lamb</h3>
+                            <span class="menu-card-price">$78</span>
+                        </div>
+                        <p>New Zealand rack of lamb with rosemary jus and dauphinoise</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-card scroll-animate" data-category="desserts">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Chocolate Souffle" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Chocolate Soufflé</h3>
+                            <span class="menu-card-price">$28</span>
+                        </div>
+                        <p>Valrhona dark chocolate soufflé with vanilla crème anglaise</p>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-animate" data-category="desserts">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Creme Brulee" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Crème Brûlée</h3>
+                            <span class="menu-card-price">$24</span>
+                        </div>
+                        <p>Classic Tahitian vanilla with caramelized sugar crust</p>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-animate" data-category="desserts">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/1099680/pexels-photo-1099680.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Tiramisu" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Maison Tiramisu</h3>
+                            <span class="menu-card-price">$26</span>
+                        </div>
+                        <p>Espresso-soaked ladyfingers with mascarpone and cocoa</p>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-card scroll-animate" data-category="drinks">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/2789240/pexels-photo-2789240.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Champagne" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Dom Pérignon 2012</h3>
+                            <span class="menu-card-price">$85</span>
+                        </div>
+                        <p>Vintage champagne with notes of white fruit and brioche</p>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-animate" data-category="drinks">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/338713/pexels-photo-338713.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Cocktail" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Golden Elixir</h3>
+                            <span class="menu-card-price">$22</span>
+                        </div>
+                        <p>Our signature cocktail with cognac, saffron, and champagne</p>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-animate" data-category="drinks">
+                    <div class="menu-card-img">
+                        <img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Wine" loading="lazy" />
+                        <div class="menu-card-overlay">
+                            <button class="btn-order">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Château Margaux 2015</h3>
+                            <span class="menu-card-price">$120</span>
+                        </div>
+                        <p>Premium Bordeaux with deep cassis and elegant tannins</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section id="offers" class="offers section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <p class="section-subtitle">Limited Time</p>
+                <h2 class="section-title">Special <span>Offers</span></h2>
+            </div>
+            <div class="offers-grid">
+                <div class="offer-card scroll-animate">
+                    <div class="offer-badge">30% OFF</div>
+                    <h3>Weekend Brunch</h3>
+                    <p>Enjoy our curated brunch menu every Saturday and Sunday with 30% off all starters and desserts.
+                    </p>
+                    <div class="offer-timer" data-hours="48">
+                        <div class="timer-block"><span class="timer-hours">00</span><small>Hrs</small></div>
+                        <div class="timer-sep">:</div>
+                        <div class="timer-block"><span class="timer-mins">00</span><small>Min</small></div>
+                        <div class="timer-sep">:</div>
+                        <div class="timer-block"><span class="timer-secs">00</span><small>Sec</small></div>
+                    </div>
+                </div>
+                <div class="offer-card scroll-animate">
+                    <div class="offer-badge">COMBO</div>
+                    <h3>Romantic Dinner for Two</h3>
+                    <p>3-course meal with a bottle of champagne. Perfect for anniversaries and special celebrations.</p>
+                    <div class="offer-price"><span class="offer-old">$320</span><span class="offer-new">$199</span>
+                    </div>
+                </div>
+                <div class="offer-card scroll-animate">
+                    <div class="offer-badge">NEW</div>
+                    <h3>Chef's Tasting Menu</h3>
+                    <p>7-course journey through Chef Laurent's latest creations, paired with premium wines.</p>
+                    <div class="offer-price"><span class="offer-new">$250 / person</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <p class="section-subtitle">Reserve</p>
+                <h2 class="section-title">Book Your <span>Table</span></h2>
+            </div>
+            <div class="reservation-grid">
+                <div class="reservation-info scroll-animate">
+                    <div class="res-info-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Mon - Fri: 6:00 PM - 11:00 PM</p>
+                            <p>Sat - Sun: 11:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="res-info-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+33 1 42 86 87 88</p>
+                        </div>
+                    </div>
+                    <div class="res-info-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        <div>
+                            <h4>Email</h4>
+                            <p>reservations@lamaisondoree.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="reservation-form scroll-animate" id="reservation-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-name">Full Name</label>
+                            <input type="text" id="res-name" name="name" placeholder="John Doe" required />
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-phone">Phone</label>
+                            <input type="tel" id="res-phone" name="phone" placeholder="+1 234 567 890" required />
+                            <span class="form-error"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-email">Email</label>
+                        <input type="email" id="res-email" name="email" placeholder="john@example.com" required />
+                        <span class="form-error"></span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="res-date">Date</label>
+                            <input type="date" id="res-date" name="date" required />
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-time">Time</label>
+                            <select id="res-time" name="time" required>
+                                <option value="">Select time</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="18:30">6:30 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                                <option value="19:30">7:30 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                                <option value="20:30">8:30 PM</option>
+                                <option value="21:00">9:00 PM</option>
+                                <option value="21:30">9:30 PM</option>
+                                <option value="22:00">10:00 PM</option>
+                            </select>
+                            <span class="form-error"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-guests">Number of Guests</label>
+                        <select id="res-guests" name="guests" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7">7 Guests</option>
+                            <option value="8">8+ Guests</option>
+                        </select>
+                        <span class="form-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Reserve Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <p class="section-subtitle">Testimonials</p>
+                <h2 class="section-title">What Our <span>Guests</span> Say</h2>
+            </div>
+            <div class="testimonial-slider scroll-animate" id="testimonial-slider">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                        </div>
+                        <p>"An absolutely transcendent dining experience. The wagyu was prepared to perfection, and the
+                            ambiance is unlike anything I've ever experienced. This is not just a meal &mdash; it's a
+                            journey."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=80"
+                                alt="James Mitchell" loading="lazy" />
+                            <div>
+                                <h4>James Mitchell</h4>
+                                <span>Food Critic, The Times</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                        </div>
+                        <p>"We celebrated our anniversary here and it was magical. The Romantic Dinner package exceeded
+                            all expectations. Chef Laurent personally came to our table &mdash; such a beautiful touch."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=80"
+                                alt="Sophie Laurent" loading="lazy" />
+                            <div>
+                                <h4>Sophie Laurent</h4>
+                                <span>Regular Guest</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                        </div>
+                        <p>"The tasting menu is a must. Every course was a revelation. The wine pairings were impeccable
+                            and the service was world-class. Easily the best restaurant in the city."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/937481/pexels-photo-937481.jpeg?auto=compress&cs=tinysrgb&w=80"
+                                alt="David Chen" loading="lazy" />
+                            <div>
+                                <h4>David Chen</h4>
+                                <span>Michelin Guide Reviewer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9734;</span>
+                        </div>
+                        <p>"From the moment you walk in, you know this place is special. The attention to detail is
+                            extraordinary &mdash; from the tableware to the presentation of each dish. A true gem."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=80"
+                                alt="Emma Williams" loading="lazy" />
+                            <div>
+                                <h4>Emma Williams</h4>
+                                <span>Lifestyle Blogger</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-btn" id="prev-testimonial" aria-label="Previous">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6" />
+                        </svg>
+                    </button>
+                    <div class="testimonial-dots" id="testimonial-dots"></div>
+                    <button class="testimonial-btn" id="next-testimonial" aria-label="Next">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <p class="section-subtitle">Gallery</p>
+                <h2 class="section-title">Visual <span>Journey</span></h2>
+            </div>
+            <div class="gallery-grid scroll-animate">
+                <div class="gallery-item gallery-item-tall">
+                    <img src="https://images.pexels.com/photos/2608024/pexels-photo-2608024.jpeg?auto=compress&cs=tinysrgb&w=600"
+                        alt="Dining room" loading="lazy" />
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/675951/pexels-photo-675951.jpeg?auto=compress&cs=tinysrgb&w=400"
+                        alt="Steak" loading="lazy" />
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=400"
+                        alt="Dessert" loading="lazy" />
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item gallery-item-wide">
+                    <img src="https://images.pexels.com/photos/3184192/pexels-photo-3184192.jpeg?auto=compress&cs=tinysrgb&w=600"
+                        alt="Kitchen" loading="lazy" />
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/725998/pexels-photo-725998.jpeg?auto=compress&cs=tinysrgb&w=400"
+                        alt="Lobster" loading="lazy" />
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item gallery-item-tall">
+                    <img src="https://images.pexels.com/photos/2789240/pexels-photo-2789240.jpeg?auto=compress&cs=tinysrgb&w=600"
+                        alt="Champagne" loading="lazy" />
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=400"
+                        alt="Lamb" loading="lazy" />
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.pexels.com/photos/338713/pexels-photo-338713.jpeg?auto=compress&cs=tinysrgb&w=400"
+                        alt="Cocktail" loading="lazy" />
+                    <div class="gallery-overlay"><span>View</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous"><svg width="24" height="24"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6" />
+            </svg></button>
+        <button class="lightbox-next" id="lightbox-next" aria-label="Next"><svg width="24" height="24"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6" />
+            </svg></button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="" />
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <p class="section-subtitle">Get in Touch</p>
+                <h2 class="section-title">Contact <span>Us</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-map scroll-animate">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.999!2d2.3364!3d48.874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDjCsDUyJzI2LjQiTiAywrAyMCcxMS4wIkU!5e0!3m2!1sen!2sfr!4v1"
+                        width="100%" height="100%" style="border:0;filter:invert(90%) hue-rotate(180deg);"
+                        allowfullscreen="" loading="lazy" title="Restaurant location map"></iframe>
+                </div>
+                <div class="contact-info scroll-animate">
+                    <div class="contact-item">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <div>
+                            <h4>Address</h4>
+                            <p>42 Rue du Faubourg Saint-Honoré<br>75008 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+33 1 42 86 87 88</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon - Fri: 6:00 PM - 11:00 PM<br>Sat - Sun: 11:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>La Maison <span>Doree</span></h3>
+                    <p>Where culinary artistry meets timeless elegance. Experience the finest dining in the heart of
+                        Paris.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#reservation">Reservations</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Private Dining</a></li>
+                        <li><a href="#">Catering</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and updates.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Your email address" required />
+                        <button type="submit" aria-label="Subscribe">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 La Maison Doree. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal">
+            <div class="modal-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                    <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+            </div>
+            <h3>Reservation Confirmed!</h3>
+            <p>Thank you for choosing La Maison Doree. We look forward to welcoming you. A confirmation email has been
+                sent.</p>
+            <button class="btn btn-primary" id="modal-close">Wonderful</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
